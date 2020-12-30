@@ -1,1 +1,1 @@
-Welcome to the Happy Bird wiki!
+**Welcome to the Happy Bird wiki!**
